@@ -1,13 +1,5 @@
 # Calculator-python
-
-Python Program to Make a Simple Calculator
-To understand this example, you should have the knowledge of the following Python programming topics:
-
-Python Operators
-Python Functions
-Python Function Arguments
-Python User-defined Functions
-Example: Simple Calculator by Using Functions
+#Python Program to Make a Simple Calculator
 # This function adds two numbers
 def add(x, y):
     return x + y
